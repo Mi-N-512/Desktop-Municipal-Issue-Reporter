@@ -1,3 +1,5 @@
 * text=auto
 **/wwwroot/lib/** linguist-vendored=true
 *.Designer.cs linguist-generated=true
+
+*.cs linguist-language=C# linguist-detectable=true
